@@ -1,20 +1,288 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LectraHub — Your Lectures, Everywhere</title>
-  <meta name="description" content="LectraHub is the all-in-one lecture management platform for universities. Deliver courses, quizzes, real-time chat, progress tracking, and offline PDF access across Windows and Android." />
+  <meta name="description" content="LectraHub is the all-in-one lecture app for universities: video lectures, offline PDF notes, quizzes, real-time chat, announcements and progress tracking. One app on Windows and Android." />
+  <link rel="icon" href="icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;color:#1e293b;background:#fff;line-height:1.6;overflow-x:hidden}.container{max-width:1140px;margin:0 auto;padding:0 24px}img{max-width:100%;display:block}a{text-decoration:none;color:inherit}:root{--indigo:#4F46E5;--indigo-dark:#4338CA;--orange:#F97316;--blue:#174195;--green:#16a34a;--slate-900:#0f172a;--slate-800:#1e293b;--slate-600:#475569;--slate-400:#94a3b8;--slate-200:#e2e8f0;--slate-50:#f8fafc}h1{font-size:clamp(2.4rem,5vw,3.6rem);font-weight:900;line-height:1.1;letter-spacing:-0.03em;color:var(--slate-900)}h2{font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:800;line-height:1.15;letter-spacing:-0.02em;color:var(--slate-900)}h3{font-size:1.15rem;font-weight:700;color:var(--slate-900)}p{color:var(--slate-600)}.text-gradient{background:linear-gradient(135deg,var(--indigo) 0%,var(--orange) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.text-gradient-light{background:linear-gradient(135deg,#a5b4fc 0%,#fdba74 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.95rem;border-radius:12px;border:none;cursor:pointer;transition:all .25s cubic-bezier(.16,1,.3,1);text-decoration:none}.btn-primary{background:linear-gradient(135deg,var(--indigo) 0%,var(--indigo-dark) 100%);color:#fff;padding:14px 28px;box-shadow:0 4px 14px rgba(79,70,229,.35)}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(79,70,229,.4)}.btn-ghost{background:transparent;color:var(--slate-600);padding:14px 24px;border:1.5px solid var(--slate-200)}.btn-ghost:hover{border-color:var(--indigo);color:var(--indigo);background:rgba(79,70,229,.04)}.btn-white{background:#fff;color:var(--indigo);padding:16px 32px;font-size:1rem;box-shadow:0 4px 14px rgba(0,0,0,.15)}.btn-white:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.2)}.btn-block{width:100%;justify-content:center}.btn-lg{padding:16px 32px;font-size:1rem}.tag{display:inline-block;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--indigo);background:rgba(79,70,229,.08);padding:6px 14px;border-radius:20px}.tag-light{background:rgba(255,255,255,.15);color:#c7d2fe}.sec-head{text-align:center;margin-bottom:60px}.sec-head .tag{margin-bottom:16px}.sec-head p{max-width:540px;margin:16px auto 0;font-size:1.05rem}.sec-head.light h2,.sec-head.light p{color:#fff}.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:16px 0;transition:all .3s}.nav.scrolled{background:rgba(255,255,255,.92);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom:1px solid rgba(79,70,229,.08);box-shadow:0 1px 12px rgba(0,0,0,.04);padding:10px 0}.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}.brand{display:flex;align-items:center;gap:6px}.brand-lectra{font-weight:900;font-size:20px;letter-spacing:2px;color:var(--indigo)}.brand-hub{font-weight:800;font-size:16px;color:#fff;background:var(--orange);padding:3px 10px;border-radius:7px}.nav-links{display:flex;gap:32px}.nav-links a{font-size:.9rem;font-weight:600;color:var(--slate-600);transition:color .2s}.nav-links a:hover{color:var(--indigo)}.nav-cta{font-size:.85rem;font-weight:700;color:#fff;background:var(--indigo);padding:10px 20px;border-radius:10px;transition:all .2s}.nav-cta:hover{background:var(--indigo-dark)}.nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:4px;flex-direction:column;gap:5px}.nav-toggle span{display:block;width:22px;height:2px;background:var(--slate-800);border-radius:2px;transition:all .3s}.hero{position:relative;padding:140px 0 80px;overflow:hidden;background:linear-gradient(180deg,#f8fafc 0%,#eef2ff 50%,#fff 100%)}.hero-glow{position:absolute;top:-200px;right:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(79,70,229,.12) 0%,transparent 70%);pointer-events:none}.hero-grid-bg{position:absolute;inset:0;opacity:.4;background-image:radial-gradient(rgba(79,70,229,.08) 1px,transparent 1px);background-size:32px 32px;pointer-events:none}.hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative;z-index:1}.hero-chip{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;color:var(--indigo);background:rgba(79,70,229,.08);border:1px solid rgba(79,70,229,.15);padding:8px 16px;border-radius:24px;margin-bottom:20px}.chip-pulse{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}.hero-sub{font-size:1.1rem;max-width:520px;margin:20px 0 32px;line-height:1.7}.hero-btns{display:flex;gap:12px;flex-wrap:wrap}.hero-social-proof{display:flex;align-items:center;gap:12px;margin-top:40px}.avatars{display:flex}.av{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;background:var(--c);border:2.5px solid #fff;margin-left:-8px}.av:first-child{margin-left:0}.hero-social-proof span{font-size:.85rem;color:var(--slate-600)}.hero-visual{position:relative;padding-bottom:44px}.phone-mockup{width:200px;background:#1a1a2e;border-radius:26px;padding:7px;box-shadow:0 22px 50px rgba(0,0,0,.3),0 0 0 1px rgba(255,255,255,.1);position:absolute;left:-28px;bottom:-34px;z-index:3}.phone-notch{width:80px;height:6px;background:#0a0a0f;border-radius:3px;margin:4px auto 8px}.phone-screen{background:#0f172a;border-radius:20px;padding:14px;min-height:400px}.phone-header{display:flex;align-items:center;gap:10px;margin-bottom:14px}.ph-brand{font-weight:800;font-size:12px;color:#a5b4fc;letter-spacing:1px}.ph-brand span{font-weight:800;font-size:10px;color:#fff;background:var(--orange);padding:2px 6px;border-radius:4px;margin-left:3px}.ph-title{font-size:13px;font-weight:700;color:#fff}.phone-progress{background:rgba(255,255,255,.06);border-radius:10px;padding:10px;margin-bottom:12px;display:flex;align-items:center;gap:8px}.pp-label{font-size:10px;color:var(--slate-400);font-weight:600;white-space:nowrap}.pp-bar{flex:1;height:5px;background:rgba(255,255,255,.1);border-radius:3px;overflow:hidden}.pp-fill{height:100%;background:linear-gradient(90deg,var(--orange),#facc15);border-radius:3px}.pp-pct{font-size:10px;font-weight:700;color:var(--slate-400)}.phone-card{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.05);border-radius:10px;padding:10px;margin-bottom:8px;border:1px solid rgba(255,255,255,.06)}.pc-thumb{width:40px;height:40px;border-radius:8px;background:linear-gradient(135deg,#4F46E5,#6366F1);flex-shrink:0}.pc-thumb.t2{background:linear-gradient(135deg,var(--orange),#fb923c)}.pc-info{flex:1;min-width:0}.pc-title{font-size:12px;font-weight:700;color:#fff;margin-bottom:4px}.pc-pills{display:flex;gap:4px;flex-wrap:wrap}.pill{font-size:9px;font-weight:600;padding:2px 6px;border-radius:6px}.pill-v{background:rgba(79,70,229,.2);color:#a5b4fc}.pill-p{background:rgba(249,115,22,.2);color:#fdba74}.pill-q{background:rgba(22,163,74,.2);color:#86efac}.pc-ring{width:36px;height:36px;position:relative;flex-shrink:0}.pc-ring svg{width:36px;height:36px}.pc-ring span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:#fff}.phone-chat-preview{margin-top:12px;display:flex;flex-direction:column;gap:6px}.chat-bub{padding:7px 12px;border-radius:12px;font-size:10px;max-width:75%}.chat-bub.sent{background:linear-gradient(135deg,var(--blue),#1e56b3);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}.chat-bub.recv{background:rgba(255,255,255,.08);color:#e2e8f0;align-self:flex-start;border-bottom-left-radius:4px;border:1px solid rgba(255,255,255,.06)}.desktop-mockup{position:relative;width:100%;max-width:470px;margin-left:auto;background:#1a1a2e;border-radius:12px;overflow:hidden;z-index:1;box-shadow:0 18px 50px rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.08)}.dm-bar{display:flex;align-items:center;gap:6px;padding:8px 12px;background:#0f172a}.dm-dot{width:8px;height:8px;border-radius:50%}.dm-dot.r{background:#ef4444}.dm-dot.y{background:#eab308}.dm-dot.g{background:#22c55e}.dm-title{font-size:9px;color:var(--slate-400);margin-left:8px}.dm-body{display:flex;min-height:200px}.dm-sidebar{width:40px;background:rgba(255,255,255,.03);padding:10px 6px;display:flex;flex-direction:column;gap:8px;border-right:1px solid rgba(255,255,255,.05)}.dm-nav{height:6px;border-radius:3px;background:rgba(255,255,255,.06)}.dm-nav.active{background:var(--indigo)}.dm-content{flex:1;padding:12px}.dm-stat-row{display:flex;gap:8px;margin-bottom:12px}.dm-stat{flex:1;background:rgba(255,255,255,.04);border-radius:8px;padding:8px;text-align:center;border:1px solid rgba(255,255,255,.05)}.dm-val{font-size:14px;font-weight:800;color:#fff}.dm-lbl{font-size:7px;color:var(--slate-400);font-weight:600;text-transform:uppercase;margin-top:2px}.dm-stat.s1 .dm-val{color:var(--indigo)}.dm-stat.s2 .dm-val{color:var(--orange)}.dm-stat.s3 .dm-val{color:var(--green)}.dm-table{background:rgba(255,255,255,.03);border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,.05)}.dm-row{display:grid;grid-template-columns:1fr 1fr .6fr;gap:8px;padding:7px 10px;font-size:9px;color:var(--slate-400);align-items:center}.dm-row.head{font-weight:700;text-transform:uppercase;font-size:7px;letter-spacing:.05em;border-bottom:1px solid rgba(255,255,255,.05)}.dm-row+.dm-row{border-top:1px solid rgba(255,255,255,.03)}.dm-row span{color:#e2e8f0;font-weight:600}.dm-bar-mini{display:block;height:4px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden}.dm-bar-mini i{display:block;height:100%;background:var(--indigo);border-radius:2px}.dm-score{font-weight:700!important;font-size:10px}.dm-score.g{color:var(--green)!important}.dm-score.y{color:#eab308!important}.dm-score.r{color:#ef4444!important}.trust-bar{padding:28px 0;background:var(--slate-50);border-top:1px solid var(--slate-200);border-bottom:1px solid var(--slate-200);text-align:center}.trust-bar p{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--slate-400);margin-bottom:8px}.trust-items{display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap;font-size:.9rem;font-weight:600;color:var(--slate-600)}.trust-dot{width:5px;height:5px;border-radius:50%;background:var(--slate-400)}.features{padding:100px 0}.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.feat-card{padding:32px;border-radius:16px;border:1px solid var(--slate-200);background:#fff;transition:all .3s cubic-bezier(.16,1,.3,1)}.feat-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.08);border-color:rgba(79,70,229,.2)}.feat-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px}.fi-indigo{background:rgba(79,70,229,.1);color:var(--indigo)}.fi-orange{background:rgba(249,115,22,.1);color:var(--orange)}.fi-green{background:rgba(22,163,74,.1);color:var(--green)}.fi-blue{background:rgba(23,65,149,.1);color:var(--blue)}.fi-rose{background:rgba(244,63,94,.1);color:#f43f5e}.fi-violet{background:rgba(139,92,246,.1);color:#8b5cf6}.feat-card h3{margin-bottom:8px}.feat-card p{font-size:.9rem;line-height:1.6}.progress-section{padding:100px 0;background:var(--slate-50)}.progress-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.pv-card{background:#fff;border-radius:16px;padding:24px;border:1px solid var(--slate-200);box-shadow:0 8px 24px rgba(0,0,0,.06)}.pv-header{font-weight:700;font-size:.95rem;margin-bottom:16px;color:var(--slate-900)}.pv-items{display:flex;flex-direction:column;gap:10px;margin-bottom:20px}.pv-item{display:flex;align-items:center;gap:10px;font-size:.85rem;color:var(--slate-600)}.pv-item.done{color:var(--green)}.pv-check{width:22px;height:22px;border-radius:6px;background:rgba(22,163,74,.1);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}.pv-circle{width:22px;height:22px;border-radius:6px;border:2px solid var(--slate-200);flex-shrink:0}.pv-bar-wrap{display:flex;align-items:center;gap:10px}.pv-bar{flex:1;height:8px;background:var(--slate-200);border-radius:4px;overflow:hidden}.pv-fill{height:100%;background:linear-gradient(90deg,var(--indigo),var(--orange));border-radius:4px}.pv-pct{font-weight:800;font-size:.95rem;color:var(--indigo)}.check-list{list-style:none;display:flex;flex-direction:column;gap:14px;margin-top:24px}.check-list li{display:flex;align-items:flex-start;gap:10px;font-size:.95rem;color:var(--slate-600);line-height:1.5}.check-list svg{flex-shrink:0;margin-top:2px}.progress-text h2{margin-bottom:8px}.progress-text .tag{margin-bottom:16px}.stats-section{padding:80px 0}.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}.stat-item{padding:24px}.stat-num{font-size:2.8rem;font-weight:900;color:var(--indigo);letter-spacing:-.02em}.stat-lbl{font-size:.85rem;font-weight:600;color:var(--slate-400);margin-top:4px;text-transform:uppercase;letter-spacing:.05em}.instructor-section{padding:100px 0;background:var(--slate-50)}.inst-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.inst-card{padding:32px;border-radius:16px;background:#fff;border:1px solid var(--slate-200);transition:all .3s cubic-bezier(.16,1,.3,1)}.inst-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.08)}.inst-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(79,70,229,.1),rgba(249,115,22,.08));color:var(--indigo);margin-bottom:16px}.inst-card h3{margin-bottom:8px}.inst-card p{font-size:.9rem;line-height:1.6}.platforms-section{padding:100px 0;background:linear-gradient(135deg,var(--slate-900) 0%,#1e1b4b 100%)}.dl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:700px;margin:0 auto}.dl-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:36px 28px;text-align:center;backdrop-filter:blur(8px);transition:all .3s}.dl-card:hover{background:rgba(255,255,255,.1);transform:translateY(-4px);box-shadow:0 16px 48px rgba(0,0,0,.2)}.dl-icon{margin-bottom:16px;color:#a5b4fc}.dl-card h3{color:#fff;margin-bottom:8px;font-size:1.3rem}.dl-card p{color:var(--slate-400);font-size:.85rem;margin-bottom:16px}.dl-badge{display:inline-block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--orange);background:rgba(249,115,22,.12);padding:4px 12px;border-radius:12px;margin-bottom:20px}.final-cta{padding:100px 0}.cta-box{position:relative;text-align:center;padding:80px 40px;border-radius:24px;overflow:hidden;background:linear-gradient(135deg,var(--indigo) 0%,var(--indigo-dark) 100%)}.cta-glow{position:absolute;top:-100px;right:-100px;width:400px;height:400px;background:radial-gradient(circle,rgba(249,115,22,.3) 0%,transparent 70%);pointer-events:none}.cta-box h2{color:#fff;margin-bottom:16px;position:relative}.cta-box p{color:#c7d2fe;margin-bottom:32px;font-size:1.05rem;position:relative}.cta-box .btn{position:relative}.footer{padding:60px 0 0;background:var(--slate-900);color:var(--slate-400)}.footer-inner{display:grid;grid-template-columns:1fr 2fr;gap:60px}.footer-brand p{font-size:.85rem;margin-top:16px;line-height:1.6}.footer-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.footer-col h4{color:#fff;font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-bottom:16px}.footer-col a{display:block;font-size:.85rem;color:var(--slate-400);margin-bottom:10px;transition:color .2s}.footer-col a:hover{color:#fff}.footer-bottom{margin-top:40px;padding:16px 0;border-top:1px solid rgba(255,255,255,.06);text-align:center;font-size:.8rem}.fade-up{opacity:0;transform:translateY(24px);transition:all .6s cubic-bezier(.16,1,.3,1)}.fade-up.visible{opacity:1;transform:translateY(0)}
-@media(max-width:768px){.nav-links,.nav-cta{display:none}.nav-toggle{display:flex}.nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#fff;padding:20px 24px;gap:16px;border-bottom:1px solid var(--slate-200);box-shadow:0 8px 24px rgba(0,0,0,.08)}.hero{padding:120px 0 60px}.hero-inner{grid-template-columns:1fr;gap:40px}.hero-visual{display:flex;justify-content:center}.desktop-mockup{display:none}.hero-visual{padding-bottom:0}.phone-mockup{position:static;margin:0 auto;left:auto;bottom:auto;width:230px}.feat-grid{grid-template-columns:1fr}.progress-grid{grid-template-columns:1fr}.progress-visual{order:2}.stats-row{grid-template-columns:repeat(2,1fr);gap:16px}.stat-num{font-size:2rem}.inst-grid{grid-template-columns:1fr}.dl-grid{grid-template-columns:1fr;max-width:400px}.footer-inner{grid-template-columns:1fr;gap:32px}.footer-cols{grid-template-columns:repeat(3,1fr)}.cta-box{padding:60px 24px}}
-@media(max-width:480px){.footer-cols{grid-template-columns:1fr}.hero-btns{flex-direction:column}.hero-btns .btn{width:100%;justify-content:center}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{--indigo:#4F46E5;--indigo-dark:#4338CA;--orange:#EA580C;--orange-soft:#F97316;--blue:#1D6FE8;--green:#16a34a;--ink:#0b1020;--slate-900:#0f172a;--slate-800:#1e293b;--slate-600:#475569;--slate-400:#94a3b8;--slate-200:#e2e8f0;--slate-100:#f1f5f9;--slate-50:#f8fafc;--radius:20px}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;color:var(--slate-800);background:#fff;line-height:1.6;overflow-x:hidden}
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+h1{font-size:clamp(2.5rem,5.4vw,4rem);font-weight:900;line-height:1.05;letter-spacing:-.035em;color:var(--slate-900)}
+h2{font-size:clamp(1.9rem,3.6vw,2.75rem);font-weight:800;line-height:1.12;letter-spacing:-.025em;color:var(--slate-900)}
+h3{font-size:1.1rem;font-weight:700;color:var(--slate-900)}
+p{color:var(--slate-600)}
+.grad{background:linear-gradient(120deg,var(--blue) 0%,var(--indigo) 45%,var(--orange-soft) 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.grad-light{background:linear-gradient(120deg,#93c5fd 0%,#c4b5fd 50%,#fdba74 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.95rem;border-radius:14px;border:none;cursor:pointer;transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s,background .25s,color .25s,border-color .25s}
+.btn-primary{background:linear-gradient(135deg,var(--indigo),var(--indigo-dark));color:#fff;padding:15px 28px;box-shadow:0 6px 20px rgba(79,70,229,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(79,70,229,.42)}
+.btn-ghost{background:#fff;color:var(--slate-800);padding:15px 24px;border:1.5px solid var(--slate-200)}
+.btn-ghost:hover{border-color:var(--indigo);color:var(--indigo)}
+.btn-white{background:#fff;color:var(--indigo);padding:16px 32px;font-size:1rem;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.btn-white:hover{transform:translateY(-2px)}
+.store-btn{display:flex;align-items:center;gap:14px;padding:14px 22px;border-radius:16px;background:#fff;color:var(--slate-900);min-width:240px;box-shadow:0 10px 30px rgba(0,0,0,.25);transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s}
+.store-btn:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.store-btn small{display:block;font-size:.72rem;font-weight:600;color:var(--slate-600);text-transform:uppercase;letter-spacing:.06em}
+.store-btn strong{display:block;font-size:1.1rem;font-weight:800;line-height:1.2}
+
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--indigo);background:rgba(79,70,229,.08);padding:7px 14px;border-radius:999px}
+.tag-light{background:rgba(255,255,255,.12);color:#c7d2fe}
+.sec-head{text-align:center;margin-bottom:56px}
+.sec-head .tag{margin-bottom:16px}
+.sec-head p{max-width:580px;margin:16px auto 0;font-size:1.05rem}
+
+/* Nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:18px 0;transition:all .3s}
+.nav.scrolled{background:rgba(255,255,255,.9);backdrop-filter:blur(16px) saturate(150%);-webkit-backdrop-filter:blur(16px) saturate(150%);box-shadow:0 1px 0 rgba(15,23,42,.06),0 6px 20px rgba(15,23,42,.04);padding:10px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:34px;height:34px;border-radius:9px}
+.brand-lectra{font-weight:900;font-size:19px;letter-spacing:2px;color:var(--indigo)}
+.brand-hub{font-weight:800;font-size:15px;color:#fff;background:var(--orange);padding:2px 9px;border-radius:7px;margin-left:-4px}
+.nav-links{display:flex;gap:32px}
+.nav-links a{font-size:.9rem;font-weight:600;color:var(--slate-600);transition:color .2s}
+.nav-links a:hover{color:var(--indigo)}
+.nav-cta{font-size:.85rem;font-weight:700;color:#fff;background:var(--slate-900);padding:10px 20px;border-radius:10px;transition:background .2s}
+.nav-cta:hover{background:var(--indigo)}
+.nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:4px;flex-direction:column;gap:5px}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--slate-800);border-radius:2px}
+
+/* Hero */
+.hero{position:relative;padding:150px 0 100px;overflow:hidden;background:radial-gradient(1200px 600px at 85% -10%,rgba(79,70,229,.14),transparent 60%),radial-gradient(800px 500px at -10% 110%,rgba(249,115,22,.10),transparent 60%),linear-gradient(180deg,#f8fafc 0%,#fff 100%)}
+.hero-dots{position:absolute;inset:0;background-image:radial-gradient(rgba(79,70,229,.10) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(180deg,#000 0%,transparent 80%);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 80%);pointer-events:none}
+.hero-inner{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center;position:relative;z-index:1}
+.announce{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;font-weight:600;color:var(--slate-800);background:#fff;border:1px solid var(--slate-200);padding:6px 16px 6px 6px;border-radius:999px;margin-bottom:24px;box-shadow:0 4px 14px rgba(15,23,42,.05);transition:border-color .2s}
+.announce:hover{border-color:var(--indigo)}
+.announce b{font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#fff;background:linear-gradient(135deg,var(--indigo),var(--orange-soft));padding:4px 10px;border-radius:999px}
+.hero-sub{font-size:1.12rem;max-width:540px;margin:22px 0 34px;line-height:1.7}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero-platforms{display:flex;align-items:center;gap:18px;margin-top:36px;font-size:.85rem;color:var(--slate-600);font-weight:600}
+.hero-platforms .plat{display:flex;align-items:center;gap:8px}
+.hero-platforms .sep{width:4px;height:4px;border-radius:50%;background:var(--slate-400)}
+
+.hero-visual{position:relative;min-height:520px}
+.hero-photo{position:absolute;top:0;right:0;width:88%;height:440px;border-radius:28px;overflow:hidden;background:linear-gradient(135deg,#c7d2fe,#fed7aa);box-shadow:0 30px 70px rgba(15,23,42,.18)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(15,23,42,.45))}
+.float{position:absolute;background:#fff;border-radius:18px;box-shadow:0 18px 45px rgba(15,23,42,.18);padding:14px 16px;z-index:3}
+.float-progress{left:0;bottom:30px;width:260px}
+.float-notif{right:-10px;top:36px;display:flex;align-items:center;gap:12px;max-width:270px}
+.float-notif .ic{width:38px;height:38px;border-radius:11px;background:rgba(234,88,12,.12);color:var(--orange);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.float-notif .t{font-size:.8rem;font-weight:700;color:var(--slate-900);line-height:1.3}
+.float-notif .s{font-size:.72rem;color:var(--slate-600)}
+.fp-head{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;font-weight:700;color:var(--slate-900);margin-bottom:10px}
+.fp-head span{color:var(--indigo)}
+.fp-bar{height:8px;border-radius:4px;background:var(--slate-100);overflow:hidden;margin-bottom:12px}
+.fp-bar i{display:block;height:100%;width:0;border-radius:4px;background:linear-gradient(90deg,var(--indigo),var(--orange-soft));transition:width 1.4s cubic-bezier(.16,1,.3,1)}
+.fp-row{display:flex;align-items:center;gap:8px;font-size:.75rem;color:var(--slate-600);padding:4px 0}
+.fp-row .ck{width:18px;height:18px;border-radius:5px;background:rgba(22,163,74,.12);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800}
+.fp-row .op{width:18px;height:18px;border-radius:5px;border:2px solid var(--slate-200)}
+.float-badge{right:24px;bottom:-6px;display:flex;align-items:center;gap:10px;font-size:.8rem;font-weight:700;color:var(--slate-900)}
+.float-badge .dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(22,163,74,.5);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(22,163,74,.5)}70%{box-shadow:0 0 0 10px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
+.bob{animation:bob 6s ease-in-out infinite}
+.bob.d2{animation-delay:-3s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* Campus band */
+.campus{position:relative;min-height:340px;display:flex;align-items:center;color:#fff;overflow:hidden;background:#1e293b}
+.campus img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.campus::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,16,32,.88) 0%,rgba(11,16,32,.65) 45%,rgba(11,16,32,.15) 100%)}
+.campus .container{position:relative;z-index:2;width:100%}
+.campus .kicker{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:#fdba74;margin-bottom:12px}
+.campus h2{color:#fff;max-width:560px;font-size:clamp(1.6rem,3vw,2.3rem)}
+.campus-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.campus-list span{font-size:.85rem;font-weight:600;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px)}
+
+/* Features */
+.features{padding:110px 0}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feat-card{position:relative;padding:30px;border-radius:var(--radius);border:1px solid var(--slate-200);background:#fff;transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s,border-color .3s;overflow:hidden}
+.feat-card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--indigo),var(--orange-soft));transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.16,1,.3,1)}
+.feat-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(15,23,42,.08);border-color:transparent}
+.feat-card:hover::before{transform:scaleX(1)}
+.feat-icon{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.fi-indigo{background:rgba(79,70,229,.1);color:var(--indigo)}
+.fi-orange{background:rgba(234,88,12,.1);color:var(--orange)}
+.fi-green{background:rgba(22,163,74,.1);color:var(--green)}
+.fi-blue{background:rgba(29,111,232,.1);color:var(--blue)}
+.fi-rose{background:rgba(244,63,94,.1);color:#e11d48}
+.fi-violet{background:rgba(139,92,246,.1);color:#7c3aed}
+.feat-card h3{margin-bottom:8px}
+.feat-card p{font-size:.92rem;line-height:1.6}
+.feat-card.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;padding:0;background:linear-gradient(135deg,#eef2ff,#fff7ed)}
+.feat-card.wide .txt{padding:32px}
+.feat-card.wide .pic{height:100%;min-height:240px;background:linear-gradient(135deg,#c7d2fe,#fed7aa)}
+.feat-card.wide .pic img{width:100%;height:100%;object-fit:cover}
+
+/* Progress */
+.progress-section{padding:110px 0;background:var(--slate-50)}
+.progress-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.pv-wrap{position:relative;padding:0 0 40px 40px}
+.pv-photo{border-radius:24px;overflow:hidden;height:420px;background:linear-gradient(135deg,#c7d2fe,#fed7aa)}
+.pv-photo img{width:100%;height:100%;object-fit:cover}
+.pv-card{position:absolute;left:0;bottom:0;width:300px;background:#fff;border-radius:18px;padding:22px;box-shadow:0 20px 50px rgba(15,23,42,.16)}
+.pv-header{font-weight:800;font-size:.92rem;margin-bottom:14px;color:var(--slate-900)}
+.pv-items{display:flex;flex-direction:column;gap:9px;margin-bottom:18px}
+.pv-item{display:flex;align-items:center;gap:10px;font-size:.82rem;color:var(--slate-600)}
+.pv-check{width:22px;height:22px;border-radius:6px;background:rgba(22,163,74,.1);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;flex-shrink:0}
+.pv-circle{width:22px;height:22px;border-radius:6px;border:2px solid var(--slate-200);flex-shrink:0}
+.pv-bar-wrap{display:flex;align-items:center;gap:10px}
+.pv-bar{flex:1;height:8px;background:var(--slate-200);border-radius:4px;overflow:hidden}
+.pv-fill{height:100%;width:0;background:linear-gradient(90deg,var(--indigo),var(--orange-soft));border-radius:4px}
+.pv-pct{font-weight:800;font-size:.95rem;color:var(--indigo)}
+.progress-text .tag{margin-bottom:16px}
+.check-list{list-style:none;display:flex;flex-direction:column;gap:14px;margin-top:28px}
+.check-list li{display:flex;align-items:flex-start;gap:12px;font-size:.98rem;color:var(--slate-600);line-height:1.5}
+.check-list .ckb{width:24px;height:24px;border-radius:8px;background:rgba(22,163,74,.1);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+
+/* Stats */
+.stats-section{padding:80px 0}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stat-item{text-align:center;padding:28px 16px;border-radius:var(--radius);background:linear-gradient(180deg,#fff,var(--slate-50));border:1px solid var(--slate-200)}
+.stat-num{font-size:2.8rem;font-weight:900;letter-spacing:-.03em;background:linear-gradient(120deg,var(--indigo),var(--orange-soft));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.stat-lbl{font-size:.8rem;font-weight:700;color:var(--slate-400);margin-top:4px;text-transform:uppercase;letter-spacing:.08em}
+
+/* Instructors */
+.instructor-section{padding:110px 0;background:var(--slate-50)}
+.inst-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:stretch}
+.inst-photo{position:relative;border-radius:24px;overflow:hidden;min-height:460px;background:linear-gradient(135deg,#c7d2fe,#fed7aa)}
+.inst-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.inst-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(11,16,32,.8))}
+.inst-photo .cap{position:absolute;left:24px;right:24px;bottom:24px;z-index:2;color:#fff}
+.inst-photo .cap strong{display:block;font-size:1.2rem;font-weight:800;margin-bottom:4px}
+.inst-photo .cap span{font-size:.9rem;color:#e2e8f0}
+.inst-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.inst-card{padding:28px;border-radius:var(--radius);background:#fff;border:1px solid var(--slate-200);transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s}
+.inst-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(15,23,42,.08)}
+.inst-icon{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgba(79,70,229,.12),rgba(249,115,22,.10));color:var(--indigo);margin-bottom:16px}
+.inst-card h3{margin-bottom:8px}
+.inst-card p{font-size:.9rem;line-height:1.6}
+
+/* Platforms */
+.platforms-section{position:relative;padding:110px 0;overflow:hidden;background:radial-gradient(900px 500px at 15% 0%,rgba(79,70,229,.35),transparent 60%),radial-gradient(700px 400px at 100% 100%,rgba(234,88,12,.25),transparent 60%),var(--ink)}
+.platforms-section .sec-head h2,.platforms-section .sec-head p{color:#fff}
+.platforms-section .sec-head p{color:#cbd5e1}
+.same-app{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.devices{position:relative;padding:10px 60px 40px 0}
+.laptop{background:#1e293b;border-radius:16px 16px 6px 6px;padding:10px 10px 14px;box-shadow:0 30px 70px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.08)}
+.laptop-base{height:12px;margin:0 -28px;border-radius:0 0 14px 14px;background:linear-gradient(180deg,#334155,#1e293b)}
+.screen{background:#0f172a;border-radius:8px;overflow:hidden}
+.scr-bar{display:flex;align-items:center;gap:6px;padding:8px 12px;background:#0b1222;border-bottom:1px solid rgba(255,255,255,.05)}
+.scr-bar i{width:8px;height:8px;border-radius:50%}
+.scr-bar i:nth-child(1){background:#ef4444}.scr-bar i:nth-child(2){background:#eab308}.scr-bar i:nth-child(3){background:#22c55e}
+.scr-bar span{font-size:10px;color:var(--slate-400);margin-left:6px}
+.app-ui{padding:14px}
+.app-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.app-top .ttl{font-size:13px;font-weight:800;color:#fff}
+.app-top .ttl small{display:block;font-size:9px;font-weight:600;color:var(--slate-400)}
+.app-av{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--indigo),var(--orange-soft))}
+.app-ann{display:flex;gap:8px;align-items:center;background:rgba(234,88,12,.12);border:1px solid rgba(234,88,12,.25);border-radius:10px;padding:8px 10px;margin-bottom:10px;font-size:10px;color:#fed7aa;font-weight:600}
+.app-prog{background:rgba(255,255,255,.05);border-radius:10px;padding:9px 10px;margin-bottom:10px;display:flex;align-items:center;gap:8px;font-size:9.5px;color:var(--slate-400);font-weight:600}
+.app-prog .b{flex:1;height:5px;background:rgba(255,255,255,.1);border-radius:3px;overflow:hidden}
+.app-prog .b i{display:block;height:100%;width:72%;background:linear-gradient(90deg,var(--orange-soft),#facc15)}
+.app-cards{display:grid;gap:8px}
+.laptop .app-cards{grid-template-columns:1fr 1fr}
+.app-card{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);border-radius:10px;padding:9px}
+.app-card .th{width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,#4F46E5,#6366F1);flex-shrink:0}
+.app-card .th.o{background:linear-gradient(135deg,#ea580c,#fb923c)}
+.app-card .th.g{background:linear-gradient(135deg,#16a34a,#4ade80)}
+.app-card .th.b{background:linear-gradient(135deg,#1d6fe8,#60a5fa)}
+.app-card .n{font-size:10.5px;font-weight:700;color:#fff}
+.app-card .pills{display:flex;gap:4px;margin-top:3px}
+.app-card .pills span{font-size:8px;font-weight:700;padding:1px 6px;border-radius:5px}
+.pv{background:rgba(79,70,229,.25);color:#c7d2fe}.pp{background:rgba(234,88,12,.25);color:#fed7aa}.pq{background:rgba(22,163,74,.25);color:#bbf7d0}
+.phone{position:absolute;right:0;bottom:0;width:190px;background:#0b1222;border-radius:30px;padding:8px;box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.1);z-index:2}
+.phone .notch{width:70px;height:6px;border-radius:3px;background:#000;margin:4px auto 8px}
+.phone .screen{border-radius:22px}
+.phone .app-ui{padding:12px 10px 16px}
+.phone .app-card:nth-child(n+4){display:none}
+.same-copy h3{color:#fff;font-size:1.5rem;font-weight:800;letter-spacing:-.01em;margin-bottom:12px}
+.same-copy>p{color:#cbd5e1;margin-bottom:22px}
+.same-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-bottom:34px}
+.same-list li{display:flex;align-items:center;gap:8px;color:#e2e8f0;font-size:.9rem;font-weight:500}
+.same-list li svg{color:#86efac;flex-shrink:0}
+.store-row{display:flex;flex-wrap:wrap;gap:14px}
+.store-note{margin-top:16px;font-size:.82rem;color:var(--slate-400)}
+
+/* CTA */
+.final-cta{padding:110px 0}
+.cta-box{position:relative;text-align:center;padding:84px 40px;border-radius:28px;overflow:hidden;background:var(--indigo)}
+.cta-box .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.18;mix-blend-mode:luminosity}
+.cta-box::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(79,70,229,.92),rgba(67,56,202,.85) 55%,rgba(234,88,12,.75))}
+.cta-box>*:not(.bg){position:relative;z-index:1}
+.cta-box img.logo{width:64px;height:64px;border-radius:16px;margin:0 auto 22px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.cta-box h2{color:#fff;margin-bottom:16px}
+.cta-box p{color:#e0e7ff;margin-bottom:32px;font-size:1.05rem}
+
+/* Footer */
+.footer{padding:64px 0 0;background:var(--ink);color:var(--slate-400)}
+.footer-inner{display:grid;grid-template-columns:1fr 2fr;gap:60px}
+.footer .brand-lectra{color:#a5b4fc}
+.footer-brand p{font-size:.85rem;margin-top:16px;line-height:1.7;color:var(--slate-400)}
+.footer-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.footer-col h4{color:#fff;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px}
+.footer-col a{display:block;font-size:.88rem;color:var(--slate-400);margin-bottom:10px;transition:color .2s}
+.footer-col a[href]:hover{color:#fff}
+.footer-bottom{margin-top:48px;padding:18px 0;border-top:1px solid rgba(255,255,255,.07);text-align:center;font-size:.8rem}
+
+.fade-up{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+.fade-up.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.bob,.float-badge .dot{animation:none}.fade-up{opacity:1;transform:none;transition:none}}
+
+@media(max-width:960px){
+  .hero-inner,.progress-grid,.same-app,.inst-layout{grid-template-columns:1fr}
+  .hero-visual{min-height:480px}
+  .feat-grid{grid-template-columns:1fr 1fr}
+  .feat-card.wide{grid-column:span 2}
+  .inst-photo{min-height:320px}
+  .devices{max-width:620px;margin:0 auto;width:100%}
+}
+@media(max-width:768px){
+  .nav-links,.nav-cta{display:none}
+  .nav-toggle{display:flex}
+  .nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#fff;padding:20px 24px;gap:16px;border-bottom:1px solid var(--slate-200);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+  .hero{padding:120px 0 70px}
+  .hero-photo{width:100%;height:360px}
+  .float-notif{right:8px;top:-18px}
+  .float-progress{bottom:0;left:8px;width:240px}
+  .float-badge{display:none}
+  .feat-grid{grid-template-columns:1fr}
+  .feat-card.wide{grid-column:auto;grid-template-columns:1fr}
+  .feat-card.wide .pic{min-height:200px;order:-1}
+  .pv-wrap{padding:0 0 60px 0}
+  .pv-card{left:16px;width:auto;right:16px}
+  .pv-photo{height:320px}
+  .stats-row{grid-template-columns:repeat(2,1fr);gap:14px}
+  .stat-num{font-size:2.1rem}
+  .inst-grid{grid-template-columns:1fr}
+  .devices{padding:0 40px 40px 0}
+  .phone{width:150px}
+  .laptop .app-cards{grid-template-columns:1fr}
+  .same-list{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr;gap:32px}
+  .cta-box{padding:60px 24px}
+}
+@media(max-width:480px){
+  .footer-cols{grid-template-columns:1fr}
+  .hero-btns{flex-direction:column}
+  .hero-btns .btn{width:100%;justify-content:center}
+  .store-btn{width:100%}
+  .hero-platforms{flex-wrap:wrap}
+}
   </style>
-</head>
 </head>
 <body>
 
@@ -22,17 +290,18 @@
   <nav class="nav" id="nav">
     <div class="container nav-inner">
       <a href="#" class="brand">
+        <img src="icon.png" alt="" />
         <span class="brand-lectra">LECTRA</span>
         <span class="brand-hub">hub</span>
       </a>
       <div class="nav-links" id="navLinks">
         <a href="#features">Features</a>
         <a href="#progress">Progress</a>
-        <a href="#platforms">Download</a>
         <a href="#instructor">Instructors</a>
+        <a href="#platforms">Download</a>
       </div>
       <a href="#platforms" class="nav-cta">Get the App</a>
-      <button  class="nav-toggle" id="navToggle" aria-label="Menu">
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -40,19 +309,19 @@
 
   <!-- Hero -->
   <section class="hero">
-    <div class="hero-glow"></div>
-    <div class="hero-grid-bg"></div>
+    <div class="hero-dots"></div>
     <div class="container hero-inner">
       <div class="hero-text">
-        <div class="hero-chip">
-          <span class="chip-pulse"></span>
-          v &mdash; Progress Tracking &amp; Practice Quizzes
-        </div>
-        <h1>Your Lectures.<br/><span class="text-gradient">Anywhere. Anytime.</span></h1>
+        <a href="#platforms" class="announce">
+          <b>New</b>
+          LectraHub is now on Windows &amp; Android
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+        <h1>Your Lectures.<br/><span class="grad">Anywhere. Anytime.</span></h1>
         <p class="hero-sub">
-          The complete university platform &mdash; video lectures, PDF notes with offline access,
-          interactive quizzes, real-time chat, and progress tracking.
-          Built for students and instructors.
+          One app for your whole course: video lectures, offline PDF notes, quizzes,
+          real-time chat, announcements and progress tracking. Students and instructors
+          use the same app on Windows or Android.
         </p>
         <div class="hero-btns">
           <a href="#platforms" class="btn btn-primary">
@@ -64,44 +333,57 @@
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
           </a>
         </div>
-        <div class="hero-social-proof">
-          <div class="avatars">
-            <div class="av" style="--c:#4F46E5">A</div>
-            <div class="av" style="--c:#F97316">M</div>
-            <div class="av" style="--c:#16a34a">S</div>
-            <div class="av" style="--c:#ec4899">R</div>
-            <div class="av" style="--c:#174195">K</div>
-          </div>
-          <span>Trusted by <strong>2000+</strong> students &amp;  members</span>
+        <div class="hero-platforms">
+          <span class="plat">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
+            Windows
+          </span>
+          <span class="sep"></span>
+          <span class="plat">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.87 3.23A11.4 11.4 0 0 0 12 8.2c-1.77 0-3.43.38-4.91.95L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+            Android
+          </span>
+          <span class="sep"></span>
+          <span>Trusted by <strong>2000+</strong> students</span>
         </div>
       </div>
+
       <div class="hero-visual">
-        <div class="phone-mockup">
-          <div class="phone-notch"></div>
-          <img class="phone-shot" src="hero-mobile.png" alt="LectraHub course content with progress tracking on mobile" style="width:100%;display:block;border-radius:20px" />
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="Students studying together with laptops" />
         </div>
-        <div class="desktop-mockup">
-          <div class="dm-bar">
-            <span class="dm-dot r"></span>
-            <span class="dm-dot y"></span>
-            <span class="dm-dot g"></span>
-            <span class="dm-title">LectraHub &mdash; Admin Panel</span>
+        <div class="float float-notif bob">
+          <div class="ic">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
           </div>
-          <img class="desktop-shot" src="hero-desktop.png" alt="LectraHub instructor progress report on desktop" style="width:100%;display:block" />
+          <div>
+            <div class="t">New announcement</div>
+            <div class="s">Quiz 2 opens Sunday at 10:00</div>
+          </div>
+        </div>
+        <div class="float float-progress bob d2">
+          <div class="fp-head">Calculus II progress <span id="fpPct">0%</span></div>
+          <div class="fp-bar"><i id="fpFill"></i></div>
+          <div class="fp-row"><span class="ck">&#10003;</span> Lecture 04 video</div>
+          <div class="fp-row"><span class="ck">&#10003;</span> Lecture 04 notes (PDF)</div>
+          <div class="fp-row"><span class="op"></span> Practice quiz</div>
+        </div>
+        <div class="float float-badge">
+          <span class="dot"></span> Works offline
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Logos / Trust bar -->
-  <section class="trust-bar">
+  <!-- Campus band -->
+  <section class="campus">
+    <img src="FacultyOfEngineering.jpg" alt="Cairo University Faculty of Engineering" />
     <div class="container">
-      <p>Built for</p>
-      <div class="trust-items">
+      <div class="kicker">Built for</div>
+      <h2>The Faculty of Engineering, Cairo University</h2>
+      <div class="campus-list">
         <span>Cairo University</span>
-        <span class="trust-dot"></span>
         <span>Faculty of Engineering</span>
-        <span class="trust-dot"></span>
         <span>Engineering Mathematics &amp; Physics Department</span>
       </div>
     </div>
@@ -112,22 +394,28 @@
     <div class="container">
       <div class="sec-head">
         <span class="tag">Features</span>
-        <h2>Everything your classroom needs.<br/><span class="text-gradient">In one app.</span></h2>
+        <h2>Everything your classroom needs.<br/><span class="grad">In one app.</span></h2>
+        <p>The same features on every device. Pick up on your phone where you left off on your PC.</p>
       </div>
       <div class="feat-grid">
-        <div class="feat-card">
-          <div class="feat-icon fi-indigo">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+        <div class="feat-card wide">
+          <div class="txt">
+            <div class="feat-icon fi-indigo">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+            </div>
+            <h3>Video Lectures</h3>
+            <p>Stream from YouTube or Google Drive with screenshot protection, rotation support, and a distraction-free player.</p>
           </div>
-          <h3>Video Lectures</h3>
-          <p>Stream from YouTube or Google Drive with screenshot protection, rotation support, and a distraction-free player.</p>
+          <div class="pic">
+            <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=900&q=80" alt="Student watching a lecture on a laptop" loading="lazy" />
+          </div>
         </div>
         <div class="feat-card">
           <div class="feat-icon fi-orange">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
           </div>
           <h3>Offline PDF Notes</h3>
-          <p>PDFs auto-download in the background. Open them offline anytime &mdash; no internet needed for studying.</p>
+          <p>PDFs download in the background. Open them anytime, with no internet needed for studying.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon fi-green">
@@ -141,86 +429,79 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
           </div>
           <h3>Real-Time Chat</h3>
-          <p>Message your instructor directly. Course-specific channels, voice messages, file attachments, and read receipts.</p>
-        </div>
-        <div class="feat-card">
-          <div class="feat-icon fi-rose">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-          </div>
-          <h3>Push Notifications</h3>
-          <p>Never miss an announcement, new lecture, quiz deadline, or grade update. Instant alerts to your device.</p>
+          <p>Message your instructor directly. Course channels, voice messages, file attachments, and read receipts.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon fi-orange">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
           </div>
           <h3>Rich Announcements</h3>
-          <p>Instructors post announcements with images, PDFs, and exam details &mdash; pinned to the top of each course so nothing gets missed.</p>
+          <p>Instructors post announcements with images, PDFs, and exam details, pinned to the top of each course in the app.</p>
+        </div>
+        <div class="feat-card">
+          <div class="feat-icon fi-rose">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          </div>
+          <h3>Push Notifications</h3>
+          <p>Instant alerts for announcements, new lectures, quiz deadlines, and grade updates.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon fi-green">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5L17 22l-5-3-5 3 1.5-8.5"/></svg>
           </div>
           <h3>Published Grades</h3>
-          <p>Quiz results reach students the moment you release them &mdash; score, percentage, attempts, and a correct/wrong breakdown, all in-app.</p>
+          <p>Results reach students the moment they're released: score, percentage, attempts, and a correct/wrong breakdown.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon fi-blue">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
           </div>
           <h3>Multi-Course</h3>
-          <p>One account, every course. Students switch between enrolled courses instantly; instructors manage them all from a single dashboard.</p>
+          <p>One account, every course. Switch between enrolled courses instantly.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon fi-violet">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
           </div>
           <h3>Dark Mode</h3>
-          <p>Study at night without eye strain. Full dark theme across every page &mdash; toggle anytime from settings.</p>
+          <p>Study at night without eye strain. A full dark theme across every page, toggled from settings.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Progress Tracking (NEW) -->
+  <!-- Progress Tracking -->
   <section class="progress-section" id="progress">
     <div class="container">
       <div class="progress-grid">
         <div class="progress-visual">
-          <div class="pv-card">
-            <div class="pv-header">Lecture 01 &mdash; Double Integrals</div>
-            <div class="pv-items">
-              <div class="pv-item done"><span class="pv-check">&#10003;</span> Video: Double Integrals Part 1</div>
-              <div class="pv-item done"><span class="pv-check">&#10003;</span> PDF: L01 Slides</div>
-              <div class="pv-item done"><span class="pv-check">&#10003;</span> PDF: L01 Notes</div>
-              <div class="pv-item"><span class="pv-circle"></span> Quiz: Chapter 1</div>
+          <div class="pv-wrap">
+            <div class="pv-photo">
+              <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1000&q=80" alt="Student taking notes while studying" loading="lazy" />
             </div>
-            <div class="pv-bar-wrap">
-              <div class="pv-bar"><div class="pv-fill" style="width:75%"></div></div>
-              <span class="pv-pct">75%</span>
+            <div class="pv-card">
+              <div class="pv-header">Lecture 01 &middot; Double Integrals</div>
+              <div class="pv-items">
+                <div class="pv-item"><span class="pv-check">&#10003;</span> Video: Double Integrals Part 1</div>
+                <div class="pv-item"><span class="pv-check">&#10003;</span> PDF: L01 Slides</div>
+                <div class="pv-item"><span class="pv-check">&#10003;</span> PDF: L01 Notes</div>
+                <div class="pv-item"><span class="pv-circle"></span> Quiz: Chapter 1</div>
+              </div>
+              <div class="pv-bar-wrap">
+                <div class="pv-bar"><div class="pv-fill"></div></div>
+                <span class="pv-pct">75%</span>
+              </div>
             </div>
           </div>
         </div>
         <div class="progress-text">
-          <span class="tag">New in v1.3.8</span>
-          <h2>Track every step of<br/><span class="text-gradient">your learning journey</span></h2>
+          <span class="tag">Progress Tracking</span>
+          <h2>Track every step of<br/><span class="grad">your learning journey</span></h2>
           <ul class="check-list">
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Per-lecture progress rings show videos, PDFs, and quizzes completed
-            </li>
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Course-level progress bar &mdash; average of all your lectures
-            </li>
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Green checkmarks on every video and PDF you've opened
-            </li>
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Practice mode &mdash; retake quizzes without affecting your grade
-            </li>
+            <li><span class="ckb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Per-lecture progress rings show the videos, PDFs, and quizzes you've completed</li>
+            <li><span class="ckb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>A course-level progress bar that averages all your lectures</li>
+            <li><span class="ckb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Green checkmarks on every video and PDF you've opened</li>
+            <li><span class="ckb"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Practice mode lets you retake quizzes without affecting your grade</li>
           </ul>
         </div>
       </div>
@@ -231,22 +512,10 @@
   <section class="stats-section" id="stats">
     <div class="container">
       <div class="stats-row">
-        <div class="stat-item">
-          <div class="stat-num" data-target="2000">0</div>
-          <div class="stat-lbl">Active Students</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-num" data-target="5">0</div>
-          <div class="stat-lbl">Courses Delivered</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-num" data-target="60">0</div>
-          <div class="stat-lbl">Lectures Uploaded</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-num" data-target="98">0</div>
-          <div class="stat-lbl">% Uptime</div>
-        </div>
+        <div class="stat-item"><div class="stat-num" data-target="2000" data-suffix="+">0</div><div class="stat-lbl">Active Students</div></div>
+        <div class="stat-item"><div class="stat-num" data-target="5" data-suffix="+">0</div><div class="stat-lbl">Courses Delivered</div></div>
+        <div class="stat-item"><div class="stat-num" data-target="60" data-suffix="+">0</div><div class="stat-lbl">Lectures Uploaded</div></div>
+        <div class="stat-item"><div class="stat-num" data-target="98" data-suffix="%">0</div><div class="stat-lbl">Uptime</div></div>
       </div>
     </div>
   </section>
@@ -256,36 +525,38 @@
     <div class="container">
       <div class="sec-head">
         <span class="tag">For Instructors</span>
-        <h2>A command center for<br/><span class="text-gradient">your entire course</span></h2>
+        <h2>A command center for<br/><span class="grad">your entire course</span></h2>
+        <p>The instructor tools are part of the same app. Sign in with an instructor account on Windows or Android.</p>
       </div>
-      <div class="inst-grid">
-        <div class="inst-card">
-          <div class="inst-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <div class="inst-layout">
+        <div class="inst-photo">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1000&q=80" alt="Lecture hall with students" loading="lazy" />
+          <div class="cap">
+            <strong>Run your course from anywhere</strong>
+            <span>Upload lectures, post announcements and review grades from your PC or your phone.</span>
           </div>
-          <h3>Student Progress Report</h3>
-          <p>See every student's completion rate, quiz grades, and engagement across all your courses in one sortable table.</p>
         </div>
-        <div class="inst-card">
-          <div class="inst-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        <div class="inst-grid">
+          <div class="inst-card">
+            <div class="inst-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h3>Student Progress Report</h3>
+            <p>See every student's completion rate, quiz grades, and engagement across your courses in one sortable table.</p>
           </div>
-          <h3>Quiz Analytics</h3>
-          <p>View scores, attempts, correct/wrong breakdowns, and grant retries per student &mdash; all from the admin panel.</p>
-        </div>
-        <div class="inst-card">
-          <div class="inst-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          <div class="inst-card">
+            <div class="inst-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+            <h3>Quiz Analytics</h3>
+            <p>View scores, attempts, and correct/wrong breakdowns, and grant retries per student.</p>
           </div>
-          <h3>Course Management</h3>
-          <p>Create courses, upload lectures, manage visibility, assign moderators with granular permissions.</p>
-        </div>
-        <div class="inst-card">
-          <div class="inst-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <div class="inst-card">
+            <div class="inst-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
+            <h3>Course Management</h3>
+            <p>Create courses, upload lectures, manage visibility, and assign moderators with granular permissions.</p>
           </div>
-          <h3>Chat Moderation</h3>
-          <p>Course-specific channels, red card warnings, chat disable per student, and voice message support.</p>
+          <div class="inst-card">
+            <div class="inst-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+            <h3>Chat Moderation</h3>
+            <p>Course channels, red-card warnings, per-student chat controls, and voice messages.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -294,35 +565,72 @@
   <!-- Download / Platforms -->
   <section class="platforms-section" id="platforms">
     <div class="container">
-      <div class="sec-head light">
+      <div class="sec-head">
         <span class="tag tag-light">Download</span>
-        <h2>Get LectraHub on<br/><span class="text-gradient-light">your device</span></h2>
-        <p>Free for students and faculty members. No account required to download.</p>
+        <h2>One app.<br/><span class="grad-light">Your choice of device.</span></h2>
+        <p>LectraHub is the same app on Windows and Android, with the same features and the same account. Free for students and faculty members.</p>
       </div>
-      <div class="dl-grid">
-        <div class="dl-card">
-          <div class="dl-icon">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+
+      <div class="same-app">
+        <div class="devices">
+          <div class="laptop">
+            <div class="screen">
+              <div class="scr-bar"><i></i><i></i><i></i><span>LectraHub</span></div>
+              <div class="app-ui">
+                <div class="app-top"><div class="ttl">Calculus II<small>12 lectures &middot; 3 quizzes</small></div><div class="app-av"></div></div>
+                <div class="app-ann">&#128227; Midterm details posted: check the pinned announcement</div>
+                <div class="app-prog">Course progress <span class="b"><i></i></span> 72%</div>
+                <div class="app-cards">
+                  <div class="app-card"><div class="th"></div><div><div class="n">L01 &middot; Double Integrals</div><div class="pills"><span class="pv">Video</span><span class="pp">PDF</span><span class="pq">Quiz</span></div></div></div>
+                  <div class="app-card"><div class="th o"></div><div><div class="n">L02 &middot; Polar Coordinates</div><div class="pills"><span class="pv">Video</span><span class="pp">PDF</span></div></div></div>
+                  <div class="app-card"><div class="th g"></div><div><div class="n">L03 &middot; Triple Integrals</div><div class="pills"><span class="pv">Video</span><span class="pq">Quiz</span></div></div></div>
+                  <div class="app-card"><div class="th b"></div><div><div class="n">L04 &middot; Change of Variables</div><div class="pills"><span class="pv">Video</span><span class="pp">PDF</span></div></div></div>
+                </div>
+              </div>
+            </div>
           </div>
-          <h3>Windows</h3>
-          <p>Full admin panel, lecture management, quiz editor, student statistics, and progress reports.</p>
-          <span class="dl-badge">Windows Install</span>
-                    <a href="https://github.com/Ahmed-Naby/MTH-Lectures-App/releases/download/version/lectrahub_v1.3.8.exe" class="btn btn-primary btn-block">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Download v1.3.8
-          </a>
+          <div class="laptop-base"></div>
+          <div class="phone">
+            <div class="notch"></div>
+            <div class="screen">
+              <div class="app-ui">
+                <div class="app-top"><div class="ttl">Calculus II<small>12 lectures</small></div><div class="app-av"></div></div>
+                <div class="app-ann">&#128227; Midterm details posted</div>
+                <div class="app-prog">Progress <span class="b"><i></i></span> 72%</div>
+                <div class="app-cards">
+                  <div class="app-card"><div class="th"></div><div><div class="n">L01 &middot; Double Integrals</div><div class="pills"><span class="pv">Video</span><span class="pp">PDF</span></div></div></div>
+                  <div class="app-card"><div class="th o"></div><div><div class="n">L02 &middot; Polar Coords</div><div class="pills"><span class="pv">Video</span><span class="pp">PDF</span></div></div></div>
+                  <div class="app-card"><div class="th g"></div><div><div class="n">L03 &middot; Triple Integrals</div><div class="pills"><span class="pq">Quiz</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="dl-card">
-          <div class="dl-icon">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+
+        <div class="same-copy">
+          <h3>Everything, on both platforms</h3>
+          <p>Students and instructors get the full app wherever they install it. Your courses, progress and messages stay in sync.</p>
+          <ul class="same-list">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Video lectures</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Offline PDF notes</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Quizzes &amp; grades</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Real-time chat</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Announcements</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Progress tracking</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Notifications</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Instructor tools</li>
+          </ul>
+          <div class="store-row">
+            <a href="https://github.com/Ahmed-Naby/MTH-Lectures-App/releases/download/version/lectrahub_v1.3.8.exe" class="store-btn">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="#1D6FE8"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
+              <span><small>Download for</small><strong>Windows</strong></span>
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.lectrahub.app" class="store-btn">
+              <svg width="30" height="30" viewBox="0 0 24 24"><path fill="#16a34a" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#facc15" d="M17.2 8.6 13.8 12l3.4 3.4 3.9-2.2c.9-.5.9-1.9 0-2.4z"/><path fill="#ef4444" d="M13.8 12 3.6 22.2c.4.2.9.2 1.4-.1l12.2-6.7z"/><path fill="#1D6FE8" d="M13.8 12 17.2 8.6 5 1.9c-.5-.3-1-.3-1.4-.1z"/></svg>
+              <span><small>Get it on</small><strong>Google Play</strong></span>
+            </a>
           </div>
-          <h3>Android</h3>
-          <p>Student app with offline PDFs, push notifications, quizzes, chat, and full progress tracking.</p>
-          <span class="dl-badge">Google Play Store</span>
-          <a href="https://play.google.com/store/apps/details?id=com.lectrahub.app" class="btn btn-primary btn-block">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Download v1.3.8
-          </a>
+          <p class="store-note">No account required to download.</p>
         </div>
       </div>
     </div>
@@ -332,10 +640,11 @@
   <section class="final-cta">
     <div class="container">
       <div class="cta-box">
-        <div class="cta-glow"></div>
+        <img class="bg" src="FacultyOfEngineering.jpg" alt="" />
+        <img class="logo" src="icon.png" alt="LectraHub" />
         <h2>Ready to upgrade your<br/>lecture experience?</h2>
         <p>Join 2000+ students and faculty members already using LectraHub.</p>
-        <a href="#platforms" class="btn btn-white btn-lg">Download Free</a>
+        <a href="#platforms" class="btn btn-white">Download Free</a>
       </div>
     </div>
   </section>
@@ -345,6 +654,7 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <a href="#" class="brand">
+          <img src="icon.png" alt="" />
           <span class="brand-lectra">LECTRA</span>
           <span class="brand-hub">hub</span>
         </a>
@@ -359,21 +669,20 @@
         </div>
         <div class="footer-col">
           <h4>For Instructors</h4>
-          <a href="#instructor">Admin Panel</a>
+          <a href="#instructor">Course Management</a>
           <a href="#instructor">Progress Report</a>
-          <a href="#instructor">Quiz Management</a>
+          <a href="#instructor">Quiz Analytics</a>
         </div>
         <div class="footer-col">
           <h4>Institution</h4>
           <a>Cairo University</a>
           <a>Faculty of Engineering</a>
-          <!-- <a>Engineering Mathematics &amp; Physics Deptartment</a> -->
         </div>
       </div>
     </div>
     <div class="footer-bottom">
       <div class="container">
-        <span>Version 1.3.8</span>
+        <span>Available on Windows &amp; Android</span>
       </div>
     </div>
   </footer>
@@ -381,26 +690,34 @@
   <script>
 // Navbar scroll
 const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 40); });
+const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+window.addEventListener('scroll', onScroll); onScroll();
 // Mobile menu
 const navToggle = document.getElementById('navToggle');
 const navLinks = document.getElementById('navLinks');
-navToggle.addEventListener('click', () => { navLinks.classList.toggle('open'); });
-navLinks.querySelectorAll('a').forEach(link => { link.addEventListener('click', () => navLinks.classList.remove('open')); });
-// Scroll-reveal
-const fadeObserver = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); }); }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-document.querySelectorAll('.feat-card, .inst-card, .stat-item, .dl-card, .progress-visual, .progress-text, .cta-box, .pv-card').forEach(el => { el.classList.add('fade-up'); fadeObserver.observe(el); });
-document.querySelectorAll('.feat-card').forEach((el, i) => { el.style.transitionDelay = `${i * 0.08}s`; });
-document.querySelectorAll('.inst-card').forEach((el, i) => { el.style.transitionDelay = `${i * 0.08}s`; });
+navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+// Scroll reveal
+const fadeObserver = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); fadeObserver.unobserve(e.target); } }); }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.feat-card, .inst-card, .stat-item, .progress-visual, .progress-text, .devices, .same-copy, .cta-box, .inst-photo').forEach(el => { el.classList.add('fade-up'); fadeObserver.observe(el); });
+document.querySelectorAll('.feat-card').forEach((el, i) => el.style.transitionDelay = `${i * 0.06}s`);
+document.querySelectorAll('.inst-card').forEach((el, i) => el.style.transitionDelay = `${i * 0.08}s`);
 // Stat counters
-const statObserver = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { const el = entry.target; animateCounter(el, parseInt(el.dataset.target, 10)); statObserver.unobserve(el); } }); }, { threshold: 0.5 });
-document.querySelectorAll('.stat-num').forEach(el => { statObserver.observe(el); });
-function animateCounter(el, target) { const duration = 1800; const startTime = performance.now(); const suffix = el.closest('.stat-item')?.querySelector('.stat-lbl')?.textContent.includes('Uptime') ? '%' : '+'; function update(now) { const elapsed = now - startTime; const progress = Math.min(elapsed / duration, 1); const eased = 1 - Math.pow(1 - progress, 4); el.textContent = Math.round(target * eased) + (progress >= 1 ? suffix : ''); if (progress < 1) requestAnimationFrame(update); } requestAnimationFrame(update); }
-// Smooth scroll
-document.querySelectorAll('a[href^="#"]').forEach(anchor => { anchor.addEventListener('click', (e) => { const target = document.querySelector(anchor.getAttribute('href')); if (target) { e.preventDefault(); window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth' }); } }); });
-// Progress bar animations
-const ppFill = document.querySelector('.pp-fill'); if (ppFill) { ppFill.style.width = '0%'; setTimeout(() => { ppFill.style.transition = 'width 1.5s cubic-bezier(0.16, 1, 0.3, 1)'; ppFill.style.width = '72%'; }, 500); }
-const pvFill = document.querySelector('.pv-fill'); if (pvFill) { const pvObs = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { pvFill.style.transition = 'width 1.2s cubic-bezier(0.16, 1, 0.3, 1)'; pvFill.style.width = '75%'; pvObs.unobserve(entry.target); } }); }, { threshold: 0.5 }); pvFill.style.width = '0%'; pvObs.observe(pvFill.closest('.pv-card')); }
+const statObserver = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) { animateCounter(e.target); statObserver.unobserve(e.target); } }); }, { threshold: 0.5 });
+document.querySelectorAll('.stat-num').forEach(el => statObserver.observe(el));
+function animateCounter(el) {
+  const target = parseInt(el.dataset.target, 10), suffix = el.dataset.suffix || '', start = performance.now(), dur = 1800;
+  (function tick(now) { const p = Math.min((now - start) / dur, 1), eased = 1 - Math.pow(1 - p, 4); el.textContent = Math.round(target * eased) + (p >= 1 ? suffix : ''); if (p < 1) requestAnimationFrame(tick); })(start);
+}
+// Smooth scroll with nav offset
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const id = a.getAttribute('href'); if (id.length < 2) return; const t = document.querySelector(id); if (t) { e.preventDefault(); window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY - 72, behavior: 'smooth' }); } }));
+// Hero progress card
+const fpFill = document.getElementById('fpFill'), fpPct = document.getElementById('fpPct');
+setTimeout(() => { fpFill.style.width = '68%'; let n = 0; const iv = setInterval(() => { n += 2; fpPct.textContent = Math.min(n, 68) + '%'; if (n >= 68) clearInterval(iv); }, 30); }, 600);
+// Progress section bar
+const pvFill = document.querySelector('.pv-fill');
+const pvObs = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) { pvFill.style.transition = 'width 1.2s cubic-bezier(0.16, 1, 0.3, 1)'; pvFill.style.width = '75%'; pvObs.unobserve(e.target); } }); }, { threshold: 0.5 });
+pvObs.observe(pvFill.closest('.pv-card'));
   </script>
 </body>
 </html>
