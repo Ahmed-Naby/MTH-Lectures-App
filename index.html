@@ -51,6 +51,11 @@ p{color:var(--slate-600)}
 .brand img{width:34px;height:34px;border-radius:9px}
 .brand-lectra{font-weight:900;font-size:19px;letter-spacing:2px;color:var(--indigo)}
 .brand-hub{font-weight:800;font-size:15px;color:#fff;background:var(--orange);padding:2px 9px;border-radius:7px;margin-left:-4px}
+.brand-stack{display:flex;flex-direction:column;line-height:1.1}
+.brand-name{display:flex;align-items:center;gap:6px}
+.brand-name .brand-hub{margin-left:0}
+.brand-by{font-size:.72rem;font-weight:600;color:var(--slate-600);letter-spacing:.02em;margin-top:4px}
+.nav .brand img{width:40px;height:40px}
 .nav-links{display:flex;gap:32px}
 .nav-links a{font-size:.9rem;font-weight:600;color:var(--slate-600);transition:color .2s}
 .nav-links a:hover{color:var(--indigo)}
@@ -291,8 +296,10 @@ p{color:var(--slate-600)}
     <div class="container nav-inner">
       <a href="#" class="brand">
         <img src="icon.png" alt="" />
-        <span class="brand-lectra">LECTRA</span>
-        <span class="brand-hub">hub</span>
+        <span class="brand-stack">
+          <span class="brand-name"><span class="brand-lectra">LECTRA</span><span class="brand-hub">hub</span></span>
+          <span class="brand-by">Dr. Ahmed Abdel-Naby</span>
+        </span>
       </a>
       <div class="nav-links" id="navLinks">
         <a href="#features">Features</a>
